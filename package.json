@@ -1,0 +1,26 @@
+{
+  "name": "learn-claude-code-ts",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.105.0",
+    "async-mutex": "^0.5.0",
+    "dayjs": "^1.11.21",
+    "dotenv": "^17.4.2",
+    "glob": "^13.0.6",
+    "js-yaml": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.19.43",
+    "tsx": "^4.22.4"
+  }
+}

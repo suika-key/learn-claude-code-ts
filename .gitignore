@@ -1,0 +1,12 @@
+.env
+.mailboxes/
+.memory/
+.task_outputs/
+.tasks/
+.transcripts/
+.worktrees/
+logs/
+node_modules/
+.scheduled_tasks.json
+package-lock.json
+skills/
